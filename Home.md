@@ -1,4 +1,4 @@
-## ONLINE SOCIAL NETWORKS AND PRIVACY – LEVERAGING CRYPTOGRAPHY TO GAIN CONTROL 
+## Online Social Networks and Privacy – Leveraging Cryptography to Gain Control 
 By JOHANN REHBERGER 
  
 Online Social Networking platforms allow their customers to store and share information. A user might want to store information for themselves or share data with a small group of people, like family and close friends, or potentially everyone in the world. Users store personal information in online social networks and hence privacy aspects become 
