@@ -13,7 +13,7 @@ The main goal of this project is to research the privacy aspects of social netwo
 
 In particular, a mobile phone application, codenamed “Project Cryptbook” is discussed and implemented that allows users to encrypt information before posting the information to the social network. Even if the data accidentally becomes accessible to a third party, the third party will not be able to decrypt such data without the correct decryption key. Additionally the prototype allows seamless decryption of the encrypted information to provide access to the intended recipient. 
 
-
+![](https://github.com/wunderwuzzi23/cryptbook/blob/master/screenshot.PNG)
 
 ONLINE SOCIAL NETWORKS AND PRIVACY – LEVERAGING CRYPTOGRAPHY TO GAIN CONTROL 
 By JOHANN REHBERGER 
